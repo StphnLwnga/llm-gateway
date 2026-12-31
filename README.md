@@ -2,7 +2,7 @@
 
 A multi-tenant, OpenAI-compatible LLM gateway in Go, with routing, rate limits, budgets, usage metering and tracing across Ollama, Groq, OpenAI and Anthropic.
 
-Status: milestones 0 (walking skeleton) and 1 (streaming core) are built. The [roadmap](docs/design.md#8-roadmap-and-open-gaps) shows the milestones that add the other features.
+Status: milestones 0 (walking skeleton), 1 (streaming core) and 2 (observability) are built. The [roadmap](docs/design.md#8-roadmap-and-open-gaps) shows the milestones that add the other features.
 
 ## How it works
 
